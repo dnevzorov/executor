@@ -39,6 +39,8 @@ export const meanings: Readonly<Record<string, string>> = {
     "Caps retained MCP clients across the installation before idle clients are evicted.",
   EXECUTOR_MCP_CLIENTS_PER_USER:
     "Caps retained MCP clients per user before that user's idle clients are evicted.",
+  EXECUTOR_MCP_UI_UNLISTED_APPS:
+    "Lists app slugs, separated by commas, whose UI tools MCP Apps clients do not get in their tool list. The apps stay available through search, describe, call and execute.",
   EXECUTOR_MCP_TIMEOUT_MS: "Limits the duration of an MCP execution in milliseconds.",
   EXECUTOR_MOTEL_DATA_DIR: "Selects the bundled telemetry collector's data directory in Docker.",
   EXECUTOR_NO_UPDATE_CHECK: "Disables the periodic check for newer Executor releases.",
