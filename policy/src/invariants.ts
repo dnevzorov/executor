@@ -252,6 +252,13 @@ export const invariants = {
       "A journey cannot see which account a page read without one reached the server with.",
     imports: ["../src/index.ts", "@executor-js/sdk/core"],
   },
+  "mcp-imported-ui-account-refused": {
+    file: "packages/mcp/test/imported-ui.test.ts",
+    rule: "A UI call or page read never runs with another account because the one it names, or the one its view was opened with, is linked but unavailable.",
+    whyNoSurface:
+      "A journey cannot make one linked account's tools fail to load between two calls of a view.",
+    imports: ["../src/index.ts", "@executor-js/sdk/core"],
+  },
   "mcp-imported-ui-approval": {
     file: "packages/mcp/test/imported-ui.test.ts",
     rule: "A UI tool that needs approval runs only after the user's answer, in every approval mode.",
